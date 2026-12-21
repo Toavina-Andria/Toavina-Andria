@@ -38,12 +38,10 @@ Aussi au programme : Thymeleaf, HTML5, CSS3.
 
 | Projet | C'est quoi ? | Stack |
 |---|---|---|
-| **APJ** | Mon propre framework Java : contrôleurs, vues JSP, accès Oracle. Testé sur le projet *Ferme Akoho* | Java · JSP · Oracle · Tomcat 9 |
 | **ClickSound** | App Android : une grille de photos, un son par image, des catégories, et tout marche hors ligne | React Native · TypeScript |
 
 ## 🎯 En ce moment
 
-- 🔧 Je pousse APJ plus loin et je creuse les bases de données.
 - 💭 Une idée qui me trotte dans la tête : une application qui lit les mouvements de la main pour construire des phrases. Je commence par bien cerner le problème.
 - 🌱 Santé et éducation sont les domaines où j'aimerais voir mon code servir.
 
