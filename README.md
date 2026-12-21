@@ -8,6 +8,12 @@
 
 [✉️ Écrire à Toavina](mailto:teoandriamonta@gmail.com)
 
+<br/>
+
+![Vues du profil](https://komarev.com/ghpvc/?username=USERNAME&label=Vues&color=0e75b6&style=flat)
+[![Followers](https://img.shields.io/github/followers/USERNAME?label=Followers&style=social)](https://github.com/USERNAME?tab=followers)
+[![Ask me anything](https://img.shields.io/badge/Ask%20me-anything-1abc9c.svg)](mailto:teoandriamonta@gmail.com)
+
 </div>
 
 ---
@@ -44,6 +50,21 @@ Aussi au programme : Thymeleaf, HTML5, CSS3.
 
 - 💭 Une idée qui me trotte dans la tête : une application qui lit les mouvements de la main pour construire des phrases. Je commence par bien cerner le problème.
 - 🌱 Santé et éducation sont les domaines où j'aimerais voir mon code servir.
+
+## 📊 Activité GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="Statistiques GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Langages les plus utilisés" />
+
+<img src="https://streak-stats.demolab.com?user=USERNAME&theme=tokyonight&hide_border=true" alt="Série de contributions" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&theme=tokyo-night&hide_border=true" alt="Graphique d'activité" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=USERNAME&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophées" />
+
+</div>
 
 ## 🎒 Parcours
 
