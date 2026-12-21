@@ -10,8 +10,8 @@
 
 <br/>
 
-![Vues du profil](https://komarev.com/ghpvc/?username=USERNAME&label=Vues&color=0e75b6&style=flat)
-[![Followers](https://img.shields.io/github/followers/USERNAME?label=Followers&style=social)](https://github.com/USERNAME?tab=followers)
+![Vues du profil](https://komarev.com/ghpvc/?username=Toavina-Andria&label=Vues&color=0e75b6&style=flat)
+[![Followers](https://img.shields.io/github/followers/Toavina-Andria?label=Followers&style=social)](https://github.com/Toavina-Andria?tab=followers)
 [![Ask me anything](https://img.shields.io/badge/Ask%20me-anything-1abc9c.svg)](mailto:teoandriamonta@gmail.com)
 
 </div>
@@ -55,14 +55,14 @@ Aussi au programme : Thymeleaf, HTML5, CSS3.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="Statistiques GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Langages les plus utilisés" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Toavina-Andria&show_icons=true&theme=tokyonight&hide_border=true" alt="Statistiques GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Toavina-Andria&layout=compact&theme=tokyonight&hide_border=true" alt="Langages les plus utilisés" />
 
-<img src="https://streak-stats.demolab.com?user=USERNAME&theme=tokyonight&hide_border=true" alt="Série de contributions" />
+<img src="https://streak-stats.demolab.com?user=Toavina-Andria&theme=tokyonight&hide_border=true" alt="Série de contributions" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&theme=tokyo-night&hide_border=true" alt="Graphique d'activité" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Toavina-Andria&theme=tokyo-night&hide_border=true" alt="Graphique d'activité" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=USERNAME&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophées" />
+<img src="https://github-profile-trophy.vercel.app/?username=Toavina-Andria&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophées" />
 
 </div>
 
