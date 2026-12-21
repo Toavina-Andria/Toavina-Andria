@@ -26,19 +26,23 @@ Côté ambitions : Master, puis métier de développeur, et pourquoi pas monter 
 
 ## 🛠️ Ma boîte à outils
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+**Langages**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Langages](https://skillicons.dev/icons?i=java,php,py,c,cpp,cs,html,css&perline=8)
 
-Aussi au programme : Thymeleaf, HTML5, CSS3.
+**Frameworks & web**
+
+![Frameworks](https://skillicons.dev/icons?i=spring,codeigniter,react,angular&perline=8)
+
+**Données & déploiement**
+
+![Données](https://skillicons.dev/icons?i=postgres,mysql,firebase,docker,git&perline=8)
+
+**Design & jeu vidéo**
+
+![Design](https://skillicons.dev/icons?i=figma,ps,godot&perline=8)
+
+Et aussi : Thymeleaf.
 
 ## 🚀 Projets
 
