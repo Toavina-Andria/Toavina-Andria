@@ -44,16 +44,6 @@ Côté ambitions : Master, puis métier de développeur, et pourquoi pas monter 
 
 Et aussi : Thymeleaf.
 
-## 🚀 Projets
-
-| Projet | C'est quoi ? | Stack |
-|---|---|---|
-| **ClickSound** | App Android : une grille de photos, un son par image, des catégories, et tout marche hors ligne | React Native · TypeScript |
-
-## 🎯 En ce moment
-
-- 💭 Une idée qui me trotte dans la tête : une application qui lit les mouvements de la main pour construire des phrases. Je commence par bien cerner le problème.
-- 🌱 Santé et éducation sont les domaines où j'aimerais voir mon code servir.
 
 ## 📊 Activité GitHub
 
@@ -68,31 +58,7 @@ Et aussi : Thymeleaf.
 
 <img src="https://github-profile-trophy.vercel.app/?username=Toavina-Andria&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophées" />
 
-</div>
 
-## 🎒 Parcours
-
-- **Licence 3 Informatique** — IT University, 2026–2027
-- **Licence 2 Informatique** — IT University, 2025–2026
-- **Licence 1 Informatique** — IT University, 2024–2025
-- **Baccalauréat tertiaire** — ESCA Antanimena, 2024
-
-## 💪 Ce qui me définit
-
-- 🤝 Je me sens bien en équipe et j'aime prendre des responsabilités
-- 🔄 Je m'adapte vite et j'apprends en faisant
-- 🎨 Les interfaces bien pensées me plaisent, d'où Figma
-- 🌿 Git et GitHub au quotidien pour suivre et partager mes projets
-
-## 🌍 Langues
-
-🇲🇬 Malgache (langue maternelle) · 🇫🇷 Français (avancé) · 🇬🇧 Anglais (avancé)
-
-## ⚽ Hors du clavier
-
-📚 Lecture · 🎻 Musique classique · ⚽ Football · 🎾 Tennis · 🥾 Randonnée
-
----
 
 <div align="center">
 
