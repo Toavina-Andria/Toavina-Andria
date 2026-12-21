@@ -1,76 +1,80 @@
-
 <div align="center">
 
-# Bonjour, je suis Toavina Andriamonta
+# Toavina Andriamonta
 
-### Étudiant en Licence 3 Informatique | Développement web et logiciel
+**Étudiant en informatique · Dev web & logiciel · Madagascar 🇲🇬**
 
-Je conçois des applications utiles, structurées et adaptées aux besoins réels.
+*Du terrain de tennis au terminal : je transforme des idées en applications qui tournent vraiment.*
 
-<a href="mailto:teoandriamonta@gmail.com">Me contacter</a>
-
+[✉️ Écrire à Toavina](mailto:teoandriamonta@gmail.com)
 
 </div>
 
-## À propos de moi
+---
 
-Étudiant en **Licence 2 Informatique** à l’IT Université Andoharanofotsy, je me spécialise dans le développement d’applications web et logicielles. J’aime apprendre, travailler en équipe et transformer une idée en solution concrète.
+## 👋 Salut !
 
-## Compétences techniques
+Moi c'est Toavina, en Licence 3 à l'IT University (Andoharanofotsy). Je code surtout en **Java** et **PHP**, j'aime concevoir mes interfaces sur **Figma**, et mon moteur reste le même : partir d'un besoin réel et arriver à quelque chose qu'on peut utiliser.
 
-### Langages
+Côté ambitions : Master, puis métier de développeur, et pourquoi pas monter ma propre structure un jour.
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+## 🛠️ Ma boîte à outils
 
-### Frameworks et technologies
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white)
-![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-## Projets académiques
+Aussi au programme : Thymeleaf, HTML5, CSS3.
 
+## 🚀 Projets
 
+| Projet | C'est quoi ? | Stack |
+|---|---|---|
+| **APJ** | Mon propre framework Java : contrôleurs, vues JSP, accès Oracle. Testé sur le projet *Ferme Akoho* | Java · JSP · Oracle · Tomcat 9 |
+| **ClickSound** | App Android : une grille de photos, un son par image, des catégories, et tout marche hors ligne | React Native · TypeScript |
 
-## Formation
+## 🎯 En ce moment
 
-- **Licence 2 Informatique** — IT Université, 2025–2026
-- **Licence 1 Informatique** — IT Université, 2024–2025
+- 🔧 Je pousse APJ plus loin et je creuse les bases de données.
+- 💭 Une idée qui me trotte dans la tête : une application qui lit les mouvements de la main pour construire des phrases. Je commence par bien cerner le problème.
+- 🌱 Santé et éducation sont les domaines où j'aimerais voir mon code servir.
+
+## 🎒 Parcours
+
+- **Licence 3 Informatique** — IT University, 2026–2027
+- **Licence 2 Informatique** — IT University, 2025–2026
+- **Licence 1 Informatique** — IT University, 2024–2025
 - **Baccalauréat tertiaire** — ESCA Antanimena, 2024
 
-## Atouts
+## 💪 Ce qui me définit
 
-- Esprit d’équipe et capacité à prendre des responsabilités
-- Capacité d’apprentissage et adaptabilité
-- Intérêt pour la conception d’interfaces avec Figma
-- Utilisation de Git/GitHub pour le suivi et le partage de projets
+- 🤝 Je me sens bien en équipe et j'aime prendre des responsabilités
+- 🔄 Je m'adapte vite et j'apprends en faisant
+- 🎨 Les interfaces bien pensées me plaisent, d'où Figma
+- 🌿 Git et GitHub au quotidien pour suivre et partager mes projets
 
-## Langues
+## 🌍 Langues
 
-| Langue | Niveau |
-| --- | --- |
-| Malgache | Langue maternelle |
-| Français | Avancé |
-| Anglais | Avancé |
+🇲🇬 Malgache (langue maternelle) · 🇫🇷 Français (avancé) · 🇬🇧 Anglais (avancé)
 
-## Centres d’intérêt
+## ⚽ Hors du clavier
 
-Lecture, musique classique, football, tennis, marche et randonnée.
-
-<div align="center">
+📚 Lecture · 🎻 Musique classique · ⚽ Football · 🎾 Tennis · 🥾 Randonnée
 
 ---
 
-### Ouvert aux échanges et aux opportunités d’apprentissage
+<div align="center">
 
-<a href="mailto:teoandriamonta@gmail.com">teoandriamonta@gmail.com</a>
+### Un projet, un stage, une idée à discuter ?
+
+**Mon inbox est ouverte :** [teoandriamonta@gmail.com](mailto:teoandriamonta@gmail.com)
 
 </div>
