@@ -38,7 +38,7 @@
 
 ![Design](https://skillicons.dev/icons?i=figma,ps,godot&perline=8)
 
-Et aussi : Thymeleaf.
+
 
 
 ## 📊 Activité GitHub
