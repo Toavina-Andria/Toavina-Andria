@@ -50,9 +50,6 @@
 
 <img src="https://streak-stats.demolab.com?user=Toavina-Andria&theme=tokyonight&hide_border=true" alt="Série de contributions" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Toavina-Andria&theme=tokyo-night&hide_border=true" alt="Graphique d'activité" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=Toavina-Andria&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophées" />
 
 
 
