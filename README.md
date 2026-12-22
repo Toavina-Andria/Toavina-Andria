@@ -6,7 +6,7 @@
 
 *Les etudes bon c'est cool, vous savez quoi d'autres est cool? Creer de nouvelle chose.*
 
-[✉️ Écrire à Toavina](mailto:teoandriamonta@gmail.com)
+[Ici c'est email ](mailto:teoandriamonta@gmail.com)
 
 <br/>
 
