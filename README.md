@@ -4,7 +4,7 @@
 
 **Étudiant en informatique · Dev web & logiciel · Madagascar 🇲🇬**
 
-*Du terrain de tennis au terminal : je transforme des idées en applications qui tournent vraiment.*
+*Les etudes bon c'est cool, vous savez quoi d'autres est cool? Creer de nouvelle chose.*
 
 [✉️ Écrire à Toavina](mailto:teoandriamonta@gmail.com)
 
@@ -18,11 +18,7 @@
 
 ---
 
-## 👋 Salut !
 
-Moi c'est Toavina, en Licence 3 à l'IT University (Andoharanofotsy). Je code surtout en **Java** et **PHP**, j'aime concevoir mes interfaces sur **Figma**, et mon moteur reste le même : partir d'un besoin réel et arriver à quelque chose qu'on peut utiliser.
-
-Côté ambitions : Master, puis métier de développeur, et pourquoi pas monter ma propre structure un jour.
 
 ## 🛠️ Ma boîte à outils
 
