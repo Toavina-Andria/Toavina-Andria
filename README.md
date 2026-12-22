@@ -2,9 +2,9 @@
 
 # Toavina Andriamonta
 
-**Étudiant en informatique · Dev web & logiciel · Madagascar 🇲🇬**
+**Just someone who want to build**
 
-*Les etudes bon c'est cool, vous savez quoi d'autres est cool? Creer de nouvelle chose.*
+*"What I will ask you though is, can you give me one more line? I'm not asking you for a function. I'm not asking you for a module. I'm not asking you for a feature. Can you give me one more line?"*
 
 [Ici c'est email ](mailto:teoandriamonta@gmail.com)
 
